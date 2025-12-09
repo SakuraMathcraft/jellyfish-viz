@@ -1,0 +1,5 @@
+{
+  "name": "Jellyfish Enterprise Simulator",
+  "description": "A high-performance, enterprise-grade visualization of jellyfish dynamics using mathematical modeling. Features real-time parameter adjustment, energy monitoring, and multiple colorimetric analysis modes.",
+  "requestFramePermissions": []
+}
